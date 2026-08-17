@@ -1,0 +1,44 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+
+# Uploaded/generated files
+uploads/
+outputs/
+temp/
+tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model files
+*.pt
+*.pth
+*.onnx
+*.bin
+*.pdmodel
+*.pdiparams
+*.pdparams
+*.safetensors
+
+# PaddleX local cache
+.paddlex/
+
+# Jupyter
+.ipynb_checkpoints/
